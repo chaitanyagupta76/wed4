@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "hero": true,
+    "couple": true,
+    "venue": true,
+    "journey": true,
+    "gallery": true,
+    "livestream": true,
+    "parents": true
+  }
+}

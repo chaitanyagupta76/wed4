@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "title": "We Are Getting Married",
+    "cta": "Save the Date"
+  },
+  "couple": {
+    "title": "The Couple",
+    "groomBio": "Kind-hearted and ambitious",
+    "brideBio": "Graceful and loving"
+  },
+  "venue": {
+    "title": "The Venue",
+    "cta": "View Location"
+  },
+  "journey": {
+    "title": "Our Journey",
+    "events": [
+      "First Meeting",
+      "Proposal",
+      "Engagement"
+    ]
+  },
+  "gallery": {
+    "title": "Gallery"
+  },
+  "livestream": {
+    "title": "Live Stream",
+    "cta": "Join Live"
+  },
+  "parents": {
+    "title": "With Blessings of Parents"
+  }
+}

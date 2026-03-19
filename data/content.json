@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "groomImage": "/images/groom.png",
+    "brideImage": "/images/bride.png",
+    "weddingDate": "2026-12-12"
+  },
+  "couple": {
+    "groom": {
+      "name": "Vikram",
+      "image": "/images/groom.png"
+    },
+    "bride": {
+      "name": "Anjali",
+      "image": "/images/bride.png"
+    }
+  },
+  "venue": {
+    "mapLink": "https://maps.google.com",
+    "locationImage": "/images/venue.png"
+  },
+  "journey": [
+    {
+      "date": "2021-06",
+      "image": "/images/journey1.png"
+    },
+    {
+      "date": "2023-10",
+      "image": "/images/journey2.png"
+    },
+    {
+      "date": "2024-02",
+      "image": "/images/journey3.png"
+    }
+  ],
+  "gallery": [
+    "/images/gallery1.png",
+    "/images/gallery2.png"
+  ],
+  "livestream": {
+    "url": "https://youtube.com/embed/example"
+  },
+  "parents": {
+    "groomParents": [
+      { "name": "Rajesh", "image": "/images/groom_father.png" },
+      { "name": "Lakshmi", "image": "/images/groom_mother.png" }
+    ],
+    "brideParents": [
+      { "name": "Suresh", "image": "/images/bride_father.png" },
+      { "name": "Meena", "image": "/images/bride_mother.png" }
+    ]
+  }
+}
