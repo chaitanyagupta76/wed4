@@ -1,16 +1,30 @@
 {
   "hero": {
     "title": "We Are Getting Married",
-    "cta": "Save the Date"
+    "cta": "Save the Date",
+    "groomName": "Vikram",
+    "brideName": "Anjali"
   },
   "couple": {
     "title": "The Couple",
     "groomBio": "Kind-hearted and ambitious",
-    "brideBio": "Graceful and loving"
+    "brideBio": "Graceful and loving",
+    "groomName": "Vikram",
+    "brideName": "Anjali"
   },
   "venue": {
     "title": "The Venue",
-    "cta": "View Location"
+    "cta": "View Location",
+    "wedding": {
+      "name": "Wedding Ceremony",
+      "place": "Grand Royal Function Hall",
+      "time": "10:00 AM - 2:00 PM"
+    },
+    "reception": {
+      "name": "Grand Reception",
+      "place": "Royal Banquet Hall",
+      "time": "7:00 PM onwards"
+    }
   },
   "journey": {
     "title": "Our Journey",
@@ -21,13 +35,18 @@
     ]
   },
   "gallery": {
-    "title": "Gallery"
+    "title": "Gallery",
+    "description": "A glimpse into our beautiful moments together. We invite you to view our photo gallery."
   },
   "livestream": {
     "title": "Live Stream",
     "cta": "Join Live"
   },
   "parents": {
-    "title": "With Blessings of Parents"
+    "title": "With Blessings of Parents",
+    "groomsParentsLabel": "Groom's Parents",
+    "bridesParentsLabel": "Bride's Parents",
+    "groomParentsNames": ["Rajesh", "Lakshmi"],
+    "brideParentsNames": ["Suresh", "Meena"]
   }
 }

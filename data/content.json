@@ -2,6 +2,8 @@
   "hero": {
     "groomImage": "/images/groom.png",
     "brideImage": "/images/bride.png",
+    "groomImageTransparent": "/images/groom-transparent.png",
+    "brideImageTransparent": "/images/bride-transparent.png",
     "weddingDate": "2026-12-12"
   },
   "couple": {
@@ -15,8 +17,18 @@
     }
   },
   "venue": {
-    "mapLink": "https://maps.google.com",
-    "locationImage": "/images/venue.png"
+    "wedding": {
+      "name": "Wedding Ceremony",
+      "place": "Grand Royal Function Hall",
+      "time": "10:00 AM - 2:00 PM",
+      "mapLink": "https://maps.google.com"
+    },
+    "reception": {
+      "name": "Grand Reception",
+      "place": "Royal Banquet Hall",
+      "time": "7:00 PM onwards",
+      "mapLink": "https://maps.google.com"
+    }
   },
   "journey": [
     {

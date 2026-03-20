@@ -7,7 +7,7 @@ export default function Gallery({ data, t }: { data: string[]; t: any }) {
         </h2>
         <div className="gold-divider" />
         <p className="text-center text-sm md:text-base mb-8 italic" style={{ color: '#5a4a3a' }}>
-          A glimpse into our beautiful moments together. We invite you to view our photo gallery.
+          {t.description}
         </p>
 
         <div className="grid grid-cols-2 gap-3 md:gap-5">

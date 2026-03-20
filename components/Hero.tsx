@@ -25,17 +25,17 @@ export default function Hero({ data, t }: { data: any; t: any }) {
   }, [data.weddingDate]);
 
   return (
-    <section className="relative w-full overflow-hidden" style={{ paddingBottom: '60px' }}>
+    <section className="relative w-full overflow-hidden" style={{ paddingBottom: '30px' }}>
       {/* ===== FULL BACKGROUND ===== */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/images/bg.png" alt="" className="absolute inset-0 w-full h-full object-cover z-0" />
 
       {/* ===== DECORATIVE FRAME ===== */}
-      
+
       {/* Flower LEFT - large, overlapping top-left as a canopy arm */}
       <div className="absolute top-0 left-0 z-30 pointer-events-none"
         style={{
-          width: 'clamp(260px, 55vw, 580px)',
+          width: 'clamp(300px, 70vw, 580px)',
           animation: 'sway 5s ease-in-out infinite',
           transformOrigin: 'top left',
         }}>
@@ -46,7 +46,7 @@ export default function Hero({ data, t }: { data: any; t: any }) {
       {/* Flower RIGHT - large, overlapping top-right as a canopy arm */}
       <div className="absolute top-0 right-0 z-30 pointer-events-none"
         style={{
-          width: 'clamp(260px, 55vw, 580px)',
+          width: 'clamp(300px, 70vw, 580px)',
           animation: 'sway 5s ease-in-out infinite reverse',
           transformOrigin: 'top right',
         }}>
@@ -60,7 +60,7 @@ export default function Hero({ data, t }: { data: any; t: any }) {
           top: '0',
           left: '50%',
           transform: 'translateX(-50%)',
-          width: 'clamp(200px, 40vw, 420px)',
+          width: 'clamp(260px, 50vw, 420px)',
           animation: 'glow 3s ease-in-out infinite',
         }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -70,9 +70,9 @@ export default function Hero({ data, t }: { data: any; t: any }) {
       {/* BALLOON - upper left, below the flower canopy */}
       <div className="absolute z-20 pointer-events-none"
         style={{
-          top: 'clamp(140px, 22vw, 280px)',
+          top: 'clamp(140px, 20vw, 280px)',
           left: 'clamp(8px, 5vw, 60px)',
-          width: 'clamp(150px, 30vw, 340px)',
+          width: 'clamp(200px, 40vw, 340px)',
           animation: 'floatBalloon 5s ease-in-out infinite',
         }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -82,9 +82,9 @@ export default function Hero({ data, t }: { data: any; t: any }) {
       {/* TREE - right edge, tall, partially visible */}
       <div className="absolute z-10 pointer-events-none"
         style={{
-          top: 'clamp(80px, 14vw, 200px)',
+          top: 'clamp(120px, 15vw, 200px)',
           right: '0',
-          width: 'clamp(100px, 20vw, 220px)',
+          width: 'clamp(140px, 25vw, 220px)',
           animation: 'sway 7s ease-in-out infinite',
           transformOrigin: 'bottom right',
         }}>
@@ -92,63 +92,62 @@ export default function Hero({ data, t }: { data: any; t: any }) {
         <img src="/images/tree.png" alt="" className="w-full h-auto" />
       </div>
 
-      {/* SAILING HOUSE - bottom center, moves left-right */}
-      <div className="absolute z-20 pointer-events-none"
-        style={{
-          bottom: 'clamp(20px, 5vw, 60px)',
-          left: '50%',
-          width: 'clamp(200px, 35vw, 420px)',
-          animation: 'sailBoat 8s ease-in-out infinite',
-        }}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/sailing house.png" alt="" className="w-full h-auto drop-shadow-xl" />
-      </div>
 
       {/* ===== MAIN CONTENT ===== */}
       <div className="relative z-30 flex flex-col items-center w-full"
-        style={{ paddingTop: 'clamp(160px, 28vw, 300px)' }}>
+        style={{ paddingTop: 'clamp(180px, 20vw, 260px)' }}>
 
         {/* Couple photos row */}
-        <div className="flex items-end justify-center w-full max-w-4xl px-4 gap-2 md:gap-6">
+        <div className="flex items-end justify-center w-full max-w-4xl px-4 gap-2 md:gap-8 relative z-30">
           {/* Groom */}
           <div className="flex-1 flex justify-end">
-            <div className="rounded-t-full overflow-hidden border-4 shadow-2xl"
+            <div className="transition-transform hover:scale-105"
               style={{
-                borderColor: '#d4af37',
-                boxShadow: '0 0 40px rgba(212,175,55,0.25)',
-                width: 'clamp(120px, 22vw, 240px)',
-                height: 'clamp(160px, 30vw, 340px)',
+                width: 'clamp(140px, 25vw, 260px)',
+                height: 'clamp(200px, 35vw, 380px)',
               }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={data.groomImage} alt="Groom" className="w-full h-full object-cover" />
+              <img src={data.groomImageTransparent} alt="Groom" className="w-full h-full object-contain object-bottom drop-shadow-[0_0_20px_rgba(212,175,55,0.4)]" />
             </div>
           </div>
 
           {/* Bride */}
           <div className="flex-1 flex justify-start">
-            <div className="rounded-t-full overflow-hidden border-4 shadow-2xl"
+            <div className="transition-transform hover:scale-105"
               style={{
-                borderColor: '#d4af37',
-                boxShadow: '0 0 40px rgba(212,175,55,0.25)',
-                width: 'clamp(120px, 22vw, 240px)',
-                height: 'clamp(160px, 30vw, 340px)',
+                width: 'clamp(140px, 25vw, 260px)',
+                height: 'clamp(200px, 35vw, 380px)',
               }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={data.brideImage} alt="Bride" className="w-full h-full object-cover" />
+              <img src={data.brideImageTransparent} alt="Bride" className="w-full h-full object-contain object-bottom drop-shadow-[0_0_20px_rgba(212,175,55,0.4)]" />
             </div>
           </div>
         </div>
 
+        {/* SAILING HOUSE - moves left and right within viewport */}
+        <div className="w-full relative z-20 pointer-events-none mix-blend-screen mt-[-20px] md:mt-[-40px]"
+          style={{ height: 'clamp(120px, 18vw, 260px)' }}>
+          <div className="absolute top-0 left-0"
+            style={{
+              width: 'clamp(160px, 28vw, 380px)',
+              animation: 'sailBounce 20s ease-in-out infinite'
+            }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/sailing_house.png" alt="Sailing House" className="w-full h-auto drop-shadow-xl" />
+          </div>
+        </div>
+
         {/* Names */}
-        <h1 className="text-center mt-4 mb-1"
+        <h1 className="text-center mt-4 md:mt-8 mb-1"
           style={{
-            fontSize: 'clamp(2rem, 6vw, 4rem)',
+            fontSize: 'clamp(2.5rem, 8vw, 4.5rem)',
             fontWeight: 700,
             fontStyle: 'italic',
             color: '#f3e5ab',
             textShadow: '0 2px 20px rgba(212,175,55,0.5), 0 0 60px rgba(212,175,55,0.15)',
+            lineHeight: 1.2
           }}>
-          Vikram <span style={{ fontSize: '0.8em' }}>&amp;</span> Anjali
+          {t.groomName} <span style={{ fontSize: '0.7em' }}>&amp;</span> {t.brideName}
         </h1>
 
         <p className="text-center mb-5"

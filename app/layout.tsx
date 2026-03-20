@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <body
-        className={`${playfair.variable} antialiased min-h-screen`}
+        className={`${playfair.variable} antialiased min-h-screen overflow-x-hidden w-full`}
         style={{
           background: '#091321',
           fontFamily: 'var(--font-playfair), Georgia, serif',

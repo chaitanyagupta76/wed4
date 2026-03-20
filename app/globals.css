@@ -87,3 +87,7 @@ h1, h2, h3, h4 {
   0%, 100% { transform: translateX(-50%) translateX(-30px) rotate(-0.5deg); }
   50% { transform: translateX(-50%) translateX(30px) rotate(0.5deg); }
 }
+@keyframes sailBounce {
+  0%, 100% { transform: translateX(0) translateY(5px) rotate(-1deg); }
+  50% { transform: translateX(calc(100vw - 100%)) translateY(-5px) rotate(1deg); }
+}

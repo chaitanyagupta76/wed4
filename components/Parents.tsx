@@ -9,7 +9,7 @@ export default function Parents({ data, t }: { data: any; t: any }) {
           {/* Groom Parents */}
           <div className="text-center">
             <h3 className="text-xl font-bold italic mb-6" style={{ color: '#5a4a3a' }}>
-              Groom&apos;s Parents
+              {t.groomsParentsLabel}
             </h3>
             <div className="flex justify-center gap-6">
               {data.groomParents.map((parent: any, i: number) => (
@@ -19,7 +19,9 @@ export default function Parents({ data, t }: { data: any; t: any }) {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={parent.image} alt={parent.name} className="w-full h-full object-cover" />
                   </div>
-                  <span className="font-medium" style={{ color: '#3a2a1a' }}>{parent.name}</span>
+                  <span className="font-medium" style={{ color: '#3a2a1a' }}>
+                    {t.groomParentsNames && t.groomParentsNames[i] ? t.groomParentsNames[i] : parent.name}
+                  </span>
                 </div>
               ))}
             </div>
@@ -28,7 +30,7 @@ export default function Parents({ data, t }: { data: any; t: any }) {
           {/* Bride Parents */}
           <div className="text-center">
             <h3 className="text-xl font-bold italic mb-6" style={{ color: '#5a4a3a' }}>
-              Bride&apos;s Parents
+              {t.bridesParentsLabel}
             </h3>
             <div className="flex justify-center gap-6">
               {data.brideParents.map((parent: any, i: number) => (
@@ -38,7 +40,9 @@ export default function Parents({ data, t }: { data: any; t: any }) {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={parent.image} alt={parent.name} className="w-full h-full object-cover" />
                   </div>
-                  <span className="font-medium" style={{ color: '#3a2a1a' }}>{parent.name}</span>
+                  <span className="font-medium" style={{ color: '#3a2a1a' }}>
+                    {t.brideParentsNames && t.brideParentsNames[i] ? t.brideParentsNames[i] : parent.name}
+                  </span>
                 </div>
               ))}
             </div>

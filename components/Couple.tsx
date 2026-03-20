@@ -16,7 +16,7 @@ export default function Couple({ data, t }: { data: any; t: any }) {
               <img src={data.groom.image} alt={data.groom.name} className="w-full h-full object-cover" />
             </div>
             <div className="pt-2">
-              <h3 className="text-xl md:text-2xl font-bold mb-2">{data.groom.name}</h3>
+              <h3 className="text-xl md:text-2xl font-bold mb-2">{t.groomName}</h3>
               <p className="text-sm md:text-base leading-relaxed" style={{ color: '#5a4a3a' }}>
                 {t.groomBio}
               </p>
@@ -29,7 +29,7 @@ export default function Couple({ data, t }: { data: any; t: any }) {
           {/* Bride */}
           <div className="flex flex-row-reverse md:flex-row items-start gap-4 flex-1">
             <div className="pt-2 text-right md:text-right">
-              <h3 className="text-xl md:text-2xl font-bold mb-2">{data.bride.name}</h3>
+              <h3 className="text-xl md:text-2xl font-bold mb-2">{t.brideName}</h3>
               <p className="text-sm md:text-base leading-relaxed" style={{ color: '#5a4a3a' }}>
                 {t.brideBio}
               </p>
