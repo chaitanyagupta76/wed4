@@ -1,3 +1,7 @@
+"use client";
+
+import { Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { getLang } from "../lib/i18n";
 import { getTranslations } from "../lib/getTranslations";
 import { getContent } from "../lib/getContent";
@@ -11,8 +15,9 @@ import Gallery from "../components/Gallery";
 import Livestream from "../components/Livestream";
 import Parents from "../components/Parents";
 
-export default async function Home({ searchParams }: { searchParams: Promise<{ lang?: string }> | { lang?: string } }) {
-  const params = await (searchParams instanceof Promise ? searchParams : Promise.resolve(searchParams));
+function HomeContent() {
+  const searchParams = useSearchParams();
+  const params = { lang: searchParams.get('lang') || undefined };
   const lang = getLang(params);
   const t = getTranslations(lang);
   const content = getContent();
@@ -42,5 +47,13 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
         {config.sections.parents && <Parents data={content.parents} t={t.parents} />}
       </div>
     </div>
+  );
+}
+
+export default function Home() {
+  return (
+    <Suspense fallback={<div className="flex flex-col w-full items-center justify-center min-h-screen">Loading...</div>}>
+      <HomeContent />
+    </Suspense>
   );
 }
